@@ -457,3 +457,30 @@ em.rank { color: var(--ink); background: color-mix(in srgb, var(--plaisir) 28%, 
 .ia small { font-size: 12px; }
 
 .pbar.deb i { background: var(--fill-fix); }
+
+/* --- Nouveau mois : validation des mensualités, rentrées --- */
+body.focus #nav { display: none; }
+body.focus #view { padding-bottom: 40px; }
+.btn.soft { background: var(--soft); color: var(--ink); font-size: 14.5px; padding: 13px 16px; margin-top: 12px; box-shadow: none; }
+.prov { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+.prov .link { padding: 0; }
+.vrow { display: grid; grid-template-columns: 30px 1fr auto; gap: 12px; align-items: center; padding: 11px 0; }
+.vrow + .vrow { border-top: 1px solid var(--line); }
+.vrow.off .vt, .vrow.off .vamt { opacity: .4; }
+.chk { width: 28px; height: 28px; border-radius: 9px; border: 2px solid var(--line); display: grid; place-items: center; background: var(--card); color: var(--bg); padding: 0; transition: all .2s var(--ease); }
+.chk[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); }
+.chk svg { width: 17px; height: 17px; }
+.vt { display: flex; flex-direction: column; min-width: 0; }
+.vt b { font-weight: 620; line-height: 1.25; }
+.vt small { margin-top: 1px; }
+.vamt { display: flex; align-items: baseline; gap: 4px; }
+.vamt span { color: var(--muted); font-weight: 600; }
+.vin { width: 88px; text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; padding: 8px 10px; border: 2px solid transparent; border-radius: 12px; background: var(--soft); outline: none; }
+.vin:focus { border-color: var(--accent); background: var(--card); }
+.vsum { display: flex; flex-direction: column; gap: 9px; }
+.vl { display: flex; justify-content: space-between; font-size: 15px; font-variant-numeric: tabular-nums; }
+.vl span { color: var(--muted); }
+.vl.total { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; font-size: 17px; }
+.vl.total span { color: var(--ink); font-weight: 650; }
+.vl.total b { font-size: 22px; letter-spacing: -.02em; }
+.vl.neg b { color: var(--bad); }
